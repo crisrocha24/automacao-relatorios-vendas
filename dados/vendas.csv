@@ -1,0 +1,14 @@
+
+data,vendedor,produto,categoria,quantidade,valor_unitario
+2026-11-01,Ana,Notebook,Eletronicos,2,3500
+2026-11-02,Carlos,Mouse,Perifericos,10,80
+2026-11-03,Ana,Teclado,Perifericos,5,150
+2026-11-04,Mariana,Monitor,Eletronicos,3,900
+2026-11-05,Carlos,Notebook,Eletronicos,1,3500
+2026-11-06,Mariana,Mouse,Perifericos,8,80
+2026-11-07,Ana,Monitor,Eletronicos,2,900
+2026-11-08,Carlos,Teclado,Perifericos,6,150
+2026-11-09,Mariana,Notebook,Eletronicos,1,3500
+2026-11-10,Ana,Mouse,Perifericos,12,80
+2026-11-11,Carlos,Monitor,Eletronicos,4,900
+2026-11-12,Mariana,Teclado,Perifericos,7,150

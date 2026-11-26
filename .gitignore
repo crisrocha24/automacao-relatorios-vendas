@@ -1,0 +1,14 @@
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos gerados pelo Excel
+relatorios/*.xlsx
+
+# Configurações locais
+.vscode/
