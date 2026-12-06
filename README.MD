@@ -1,4 +1,4 @@
-# Automatizador de Relatórios de Vendas
+# Automação de Relatórios de Vendas
 
 Projeto desenvolvido em Python para automatizar a leitura, análise e geração de relatórios de vendas em Excel.
 
@@ -43,7 +43,7 @@ O arquivo Excel contém as seguintes abas:
 ## Estrutura do projeto
 
 ```text
-automatizador-relatorios/
+automacao-relatorios-vendas/
 │
 ├── dados/
 │   └── vendas.csv
@@ -62,13 +62,12 @@ automatizador-relatorios/
 **1. Clone o repositório**
 
 ```bash
-git clone https://github.com/crisrocha24/automatizador-relatorios.git
+git clone https://github.com/crisrocha24/automacao-relatorios-vendas.git
 ```
-
 **2. Entre na pasta do projeto**
 
 ```bash
-cd automatizador-relatorios
+cd automacao-relatorios-vendas
 ```
 
 **3. Crie um ambiente virtual**

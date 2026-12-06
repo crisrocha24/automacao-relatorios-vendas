@@ -77,7 +77,7 @@ def formatar_planilha(planilha):
 # ==========================================
 
 print("=" * 45)
-print("       AUTOMATIZADOR DE RELATORIOS")
+print("AUTOMACAO DE RELATORIOS DE VENDAS")
 print("=" * 45)
 
 
